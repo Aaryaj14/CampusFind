@@ -1,0 +1,177 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7f2;
+  color: #172033;
+}
+
+nav {
+  background: #142033;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h2 span {
+  color: #d9f36a;
+}
+
+button {
+  background: #d9f36a;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.hero {
+  padding: 75px 10%;
+  background: #eaf0df;
+}
+
+.hero h1 {
+  color:#172033;
+  font-size: 55px;
+  line-height: 1.2;
+}
+
+.hero h1 span {
+  color: #829c35;
+}
+
+.hero p {
+  margin: 20px 0;
+  color: #657080;
+  line-height: 1.6;
+}
+
+main {
+  padding: 55px 8%;
+}
+
+main h2 {
+  margin-bottom: 25px;
+}
+
+.search {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  max-width: 450px;
+  margin-bottom: 30px;
+}
+
+.search input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 15px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #00000008;
+}
+
+.picture {
+  height: 140px;
+  background: #edf2df;
+  display: grid;
+  place-items: center;
+  font-size: 45px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.card small {
+  color: #829c35;
+  font-weight: bold;
+}
+
+.card h3 {
+  margin: 12px 0;
+}
+
+.card p {
+  display: flex;
+  gap: 8px;
+  margin: 12px 0;
+  color: #667085;
+  font-size: 14px;
+}
+
+.card a {
+  color: #829c35;
+  text-decoration: none;
+  display: inline-flex;
+  gap: 5px;
+  margin-top: 12px;
+}
+
+.card button {
+  float: right;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: #0009;
+  display: grid;
+  place-items: center;
+  padding: 15px;
+}
+
+form {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: min(400px, 100%);
+}
+
+form h2 {
+  margin-bottom: 20px;
+}
+
+form input,
+form select {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+form button {
+  margin: 5px;
+}
+
+@media(max-width:600px) {
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  nav {
+    padding: 18px;
+  }
+}
